@@ -1,0 +1,25 @@
+body{
+    background-color: aliceblue;
+    margin-top: 100px;
+    text-align: center;
+    font-family: '微软雅黑';
+}
+
+.box{
+    width: 400px;
+    background: rgb(210, 241, 129);
+    margin:auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 10px #ccc;
+    padding: 40px;
+}
+
+button{
+    padding: 10px 25px;
+    background: rgb(99, 235, 9);
+    color: black;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
